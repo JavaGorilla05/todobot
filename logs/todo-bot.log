@@ -1,0 +1,54 @@
+2025-09-28T16:14:16.266+03:00  INFO 9096 --- [todo-bot] [main] com.todobot.todobot.TodobotApplication   : Starting TodobotApplication using Java 20.0.2 with PID 9096 (D:\IdeaProjects\todobot\target\classes started by ASUS in D:\IdeaProjects\todobot)
+2025-09-28T16:14:16.268+03:00 DEBUG 9096 --- [todo-bot] [main] com.todobot.todobot.TodobotApplication   : Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-09-28T16:14:16.269+03:00  INFO 9096 --- [todo-bot] [main] com.todobot.todobot.TodobotApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-28T16:14:16.806+03:00  INFO 9096 --- [todo-bot] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-28T16:14:16.832+03:00  INFO 9096 --- [todo-bot] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 0 JPA repository interfaces.
+2025-09-28T16:14:17.237+03:00  INFO 9096 --- [todo-bot] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-28T16:14:17.289+03:00  INFO 9096 --- [todo-bot] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-09-28T16:14:17.325+03:00  INFO 9096 --- [todo-bot] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-28T16:14:17.656+03:00  INFO 9096 --- [todo-bot] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-28T16:14:17.690+03:00  INFO 9096 --- [todo-bot] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-28T16:14:17.912+03:00  INFO 9096 --- [todo-bot] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@463afa6e
+2025-09-28T16:14:17.914+03:00  INFO 9096 --- [todo-bot] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-28T16:14:17.956+03:00  WARN 9096 --- [todo-bot] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-28T16:14:17.977+03:00  INFO 9096 --- [todo-bot] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-28T16:14:18.593+03:00  INFO 9096 --- [todo-bot] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-28T16:14:18.599+03:00  INFO 9096 --- [todo-bot] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-28T16:14:23.558+03:00  INFO 9096 --- [todo-bot] [main] com.todobot.todobot.TodobotApplication   : Started TodobotApplication in 7.907 seconds (process running for 8.966)
+2025-09-28T16:21:46.760+03:00  INFO 9096 --- [todo-bot] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-28T16:21:46.762+03:00  INFO 9096 --- [todo-bot] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-28T16:21:46.765+03:00  INFO 9096 --- [todo-bot] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-28T16:40:39.050+03:00  INFO 10696 --- [todo-bot] [main] com.todobot.todobot.TodobotApplication   : Starting TodobotApplication using Java 20.0.2 with PID 10696 (D:\IdeaProjects\todobot\target\classes started by ASUS in D:\IdeaProjects\todobot)
+2025-09-28T16:40:39.052+03:00 DEBUG 10696 --- [todo-bot] [main] com.todobot.todobot.TodobotApplication   : Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-09-28T16:40:39.054+03:00  INFO 10696 --- [todo-bot] [main] com.todobot.todobot.TodobotApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-28T16:40:39.603+03:00  INFO 10696 --- [todo-bot] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-28T16:40:39.629+03:00  INFO 10696 --- [todo-bot] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 0 JPA repository interfaces.
+2025-09-28T16:40:40.013+03:00  INFO 10696 --- [todo-bot] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-28T16:40:40.067+03:00  INFO 10696 --- [todo-bot] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-09-28T16:40:40.105+03:00  INFO 10696 --- [todo-bot] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-28T16:40:40.417+03:00  INFO 10696 --- [todo-bot] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-28T16:40:40.450+03:00  INFO 10696 --- [todo-bot] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-28T16:40:40.674+03:00  INFO 10696 --- [todo-bot] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7aa01bd9
+2025-09-28T16:40:40.676+03:00  INFO 10696 --- [todo-bot] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-28T16:40:40.719+03:00  WARN 10696 --- [todo-bot] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-28T16:40:40.742+03:00  INFO 10696 --- [todo-bot] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-28T16:40:41.350+03:00  INFO 10696 --- [todo-bot] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-28T16:40:41.356+03:00  INFO 10696 --- [todo-bot] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-28T16:40:43.284+03:00  INFO 10696 --- [todo-bot] [main] com.todobot.todobot.TodobotApplication   : Started TodobotApplication in 4.907 seconds (process running for 6.04)
+2025-09-28T16:58:48.087+03:00  INFO 10696 --- [todo-bot] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-28T16:58:48.098+03:00  INFO 10696 --- [todo-bot] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-28T16:58:48.104+03:00  INFO 10696 --- [todo-bot] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

@@ -1,0 +1,57 @@
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+telegram:
+  bot:
+    username: "YourTodoBot_Bot"
+    token: "8321113385:AAH2oQfK7evTZNXPOS-Ih0Z8QQ57jE2SinA"
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/YourTodoBot_Bot
+    username: postgres
+    password: "isasoska0505"
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update  # create, update, validate, create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          lob:
+            non_contextual_creation: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        default_schema: public
+
+
+  application:
+    name: todo-bot
+
+logging:
+  level:
+    com.todobot: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+  file:
+    name: logs/todo-bot.log
+
+app:
+  name: "Todo Telegram Bot"
+  version: "1.0.0"
+  data:
+    file: "tasks.json"  # ????????? ?????????? ? JSON
